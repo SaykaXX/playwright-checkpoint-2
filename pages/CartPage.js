@@ -7,7 +7,7 @@ export class CartPage {
     // BEGIN
     await this.page.locator('.card', { hasText: name }).click();
     await this.page.waitForURL(/\/products\/\d+/);
-    await this.page.getByRole('button', { name: 'Add to cart' }).click();
+    await this.page.getByRole('button', { name: 'Add to cart' }).first().click();
     // END
   }
 
